@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>keyboard event</title>
+    <script>
+        function keyDownEvent(){
+            document.getElementById("key-status").innerHTML="Key Down!";
+        }
+        function keyUpEvent() {
+            document.getElementById("key-status").innerHTML="Key Up!";
+            
+        }
+        function keyPressEvent(){
+            document.getElementById("key-char").innerHTML="you pressed: "+event.key;
+        }
+    </script>
+</head>
+<body>
+    <h1>keyboard based events</h1>
+    <input type="text"
+        onkeydown="keyDownEvent()"
+        onkeyup="keyUpEvent()"
+        onkeypress="keyPressEvent(event)"
+        placeholder="Place any key">
+        
+    <p id="key-status" style="color: green;font-weight: bold;"></p>
+    <p id="key-char" style="color: red; font-weight: bold;"></p>
+</body>
+</html>

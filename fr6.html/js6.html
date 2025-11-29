@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function focusField() {
+            document.getElementById("msg").innerHTML = "Input field selected!";
+        }
+
+        function blurField() {
+            document.getElementById("msg").innerHTML = "you left the field input!";
+        }
+
+        function valueChanged() {
+          document.getElementById("msg").innerHTML = "value changed";  
+        }
+
+        function submitForm(event) {
+            event.preventDefault();
+            document.getElementById("msg").innerHTML = "form submitted successfully!";
+        }
+    </script>
+</head>
+<body>
+    <h2>form based events</h2>
+    <form onsubmit="submitForm(event)">
+    <input type="text"
+        onfocus="focusField()"
+        onblur="blurField()"
+        onchange="valueChanged()"
+        placeholder="Type something">
+        <br><br>
+        <button type="submit">Submit</button>
+        </form>
+
+        <p id="msg" style="color: blue; font-weight:bold"></p>
+</body>
+</html>

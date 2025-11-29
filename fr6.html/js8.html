@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function singleClick(){
+            document.getElementById("mouse-msg").innerHTML="single click detected!";
+        }
+        function doubleClick(){
+            document.getElementById("mouse-msg").innerHTML="double click detected";
+         }
+         function mouseOver(){
+            document.getElementById("mouse-msg").innerHTML="mouse over element!";
+         }
+         function mouseOut(){
+            document.getElementById("mouse-msg").innerHTML="mouse left element!";
+         }
+         function mouseMove(){
+            document.getElementById("mouse-msg").innerHTML="mouse is moving!";
+         }
+    </script>
+</head>
+<body>
+    <h1>mouse based events</h1>
+    <div style="width:300px;height: 150px;background: grey; border: 2px solid black;"
+        onclick="singleClick()"
+        ondblclick="doubleClick()"
+        onmouseover="mouseOver()"
+        onmouseout="mouseOut()"
+        onmousemove="mouseMove()">
+
+        <p>move/click inside this box</p>
+    </div>
+
+    <p id="mouse-msg" style="color:blue;font-weight: bold;"></p>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // creating an object
+        let person={
+            name:"alisha",
+            age:25,
+            city:"jalander"
+         };
+         console.log("1.object created");
+         console.log(person);
+
+        //  accessing properties
+         console.log("\n 2. accesing properties:");
+         console.log("name:",person.name)
+         console.log("city:",person["city"]);
+
+        //  addind a new property
+        person.country="india";
+        console.log("\n 3. after adding property'country':",person);
+
+        // updating a property
+        person.age=26;
+        console.log("\n 4. after updating 'age':",person);
+
+        // deleting a property
+        delete person.city;
+        console.log("\n 5 after deleting city:" ,person);
+
+        // deleting an object with a method
+        let student={
+            name:"raj",
+            marks:85,
+            displayInfo:function(){
+                return this.name+" scored "+this.marks+" marks.";
+
+            }
+        };
+
+        console.log("\n 6 object with method:");
+        console.log(student.displayInfo());
+
+        // nested object
+        let employee={
+            name:"priya",
+            department:{
+                name:"it",
+                location:"building 3"
+            }
+        };
+
+        console.log("\n 7. nested object:");
+        console.log("department name:", employee.department.name);
+        console.log("department location:",employee.department.location);
+
+        // looping through object properties
+        console.log("\n 8.looping through object properties:");
+        for(let key in person){
+            console.log(key +": "+ person[key]);
+            console.log(key +": "+ person[key]);
+        }
+      </script>
+</body>
+</html>

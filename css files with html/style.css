@@ -1,0 +1,40 @@
+/* h2{
+    color:rgb(226, 43, 67);
+}
+
+p{
+    color: slategrey;
+}
+button{
+    color: blueviolet;
+    background-color: aqua;
+}
+
+body{
+    background-color:#ffff00;
+} */
+
+*{
+    color: brown;
+}
+
+/* h1{
+    color: violet;
+} */
+button{
+    color: black;
+    background-color: blanchedalmond;
+}
+
+#one{
+    color:cyan;
+
+}
+
+#two{
+    color:blue;
+}
+
+.myclass{
+    color: rgb(188, 12, 109);
+}
